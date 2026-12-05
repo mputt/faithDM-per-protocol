@@ -4,7 +4,7 @@ R functions to estimate a per-protocol effect in a randomized trial where some p
 
 > Li CX, Cole SR, Seligman HK, Berkowitz SA. Comparing per-protocol effect estimates for population health RCTs: a re-analysis of the Feeding America Intervention Trial for Health for Diabetes Mellitus. *Am J Epidemiol.* 2023;192(12):2094–2103. https://doi.org/10.1093/aje/kwad156
 
-The code is based on the R code in the paper's Web Appendix 2 (`per_protocol_bs_mi.r`), with corrections to the AIPW and TMLE estimators. See [Corrections to the published code](#corrections-to-the-published-code) below.
+The  code was initially created by the authors of the paper and is available in the paper's Web Appendix 2 (`per_protocol_bs_mi.r`). Here we provide corrections to the AIPW and TMLE estimators based on Claude Opus 5.5. See [Corrections to the published code](#corrections-to-the-published-code) below.
 
 ## The estimand
 
