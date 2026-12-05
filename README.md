@@ -1,6 +1,6 @@
 # Per-protocol effect estimation for randomized trials (g-computation, IPW, AIPW, TMLE)
 
-R functions to estimate a per-protocol effect in a randomized trial where some participants do not engage with their assigned arm. They follow the approach in:
+R functions to estimate a per-protocol effect in a randomized trial where some participants do not engage with their assigned arm. This follows the approach in:
 
 > Li CX, Cole SR, Seligman HK, Berkowitz SA. Comparing per-protocol effect estimates for population health RCTs: a re-analysis of the Feeding America Intervention Trial for Health for Diabetes Mellitus. *Am J Epidemiol.* 2023;192(12):2094–2103. https://doi.org/10.1093/aje/kwad156
 
