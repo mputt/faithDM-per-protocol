@@ -92,3 +92,7 @@ In a simulation where the true effect is 1 (`examples/02_double_robustness_simul
 ## Citation
 
 If you use this code, please cite Li et al. (2023) above.
+
+## License
+
+MIT, for the corrections and additions in this repository only; the original code is the work of Li et al. (2023). See [LICENSE](LICENSE).
