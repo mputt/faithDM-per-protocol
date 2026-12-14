@@ -6,6 +6,8 @@ R functions to estimate a per-protocol effect in a randomized trial where some p
 
 The  code was initially created by the authors of the paper and is available in the paper's Web Appendix 2 (`per_protocol_bs_mi.r`). Here we provide corrections to the AIPW and TMLE estimators based on Claude Opus 5.5. See [Corrections to the published code](#corrections-to-the-published-code) below.
 
+To make the code public, we created an MIT license. This 'license' is only for the corrections to the original code that we include here. Please see the original paper for the original code. 
+
 ## The estimand
 
 For each arm *a*, the target is E[Y(a, c = 0)]: the mean outcome had **all** randomized participants been assigned to arm *a* and engaged. The per-protocol effect is E[Y(1, 0)] − E[Y(0, 0)]. "Engaged" is defined by the user. For example, in the intervention arm, engaged could mean accepted the intervention and had a final outcome measurement; in the control arm, it could mean had a final outcome measurement.
